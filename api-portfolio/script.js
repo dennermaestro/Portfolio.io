@@ -1,7 +1,7 @@
 const copy = {
   'pt-BR': {
     navAbout: 'Sobre', navSkills: 'Especialidades', navProject: 'Projeto', navCta: 'Vamos conversar <span aria-hidden="true">↗</span>',
-    heroEyebrow: '<span class="pulse"></span> Disponível para desafios em qualidade', heroTitle: 'Qualidade que <em>move</em> produtos.',
+    heroEyebrow: 'QA Engineer · Testes de API', heroTitle: 'Qualidade que <em>move</em> produtos.',
     heroText: 'Sou <strong>Denner Santana</strong>, Senior QA Engineer com mais de 11 anos transformando requisitos complexos em experiências confiáveis — da API ao produto final.', heroProject: 'Conheça meu projeto <span aria-hidden="true">↓</span>',
     yearsQA: 'anos em QA', industries: 'setores de atuação', languages: 'idiomas profissionais',
     profileKicker: '01 — PERFIL', profileTitle: 'Estratégia de qualidade, com profundidade técnica.',
@@ -20,7 +20,7 @@ const copy = {
   },
   en: {
     navAbout: 'About', navSkills: 'Expertise', navProject: 'Project', navCta: 'Let’s talk <span aria-hidden="true">↗</span>',
-    heroEyebrow: '<span class="pulse"></span> Open to quality engineering challenges', heroTitle: 'Quality that <em>moves</em> products.',
+    heroEyebrow: 'QA Engineer · API testing', heroTitle: 'Quality that <em>moves</em> products.',
     heroText: 'I’m <strong>Denner Santana</strong>, a Senior QA Engineer with 11+ years of experience turning complex requirements into reliable experiences — from API to end product.', heroProject: 'Explore my project <span aria-hidden="true">↓</span>',
     yearsQA: 'years in QA', industries: 'industries served', languages: 'professional languages',
     profileKicker: '01 — PROFILE', profileTitle: 'Quality strategy, backed by technical depth.',

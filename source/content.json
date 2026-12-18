@@ -2,7 +2,7 @@
   "en": {
     "meta": {
       "title": "Denner Santana | Staff QA Engineer / SDET, AI-Driven Test Automation",
-      "description": "Staff QA Engineer / SDET with 11+ years. Agentic AI testing, MCP servers, Playwright and GitLab CI/CD. Open to remote roles in US time zones.",
+      "description": "Staff QA Engineer / SDET with 11+ years in test automation. Playwright, GitLab CI/CD, API testing and AI-driven testing with MCP servers.",
       "keywords": [
         "AI QA Engineer",
         "SDET",
@@ -32,8 +32,7 @@
         "Claude Code",
         "GitHub Copilot",
         "Shift-left testing",
-        "Risk-based testing",
-        "Remote QA engineer US time zones"
+        "Risk-based testing"
       ]
     },
     "nav": {
@@ -50,7 +49,7 @@
     "hero": {
       "eyebrow": "Staff QA Engineer / SDET · AI-Driven Test Automation",
       "headline": "Agentic testing. Human-approved.",
-      "subheadline": "11+ years in QA. I build human-in-the-loop AI testing workflows with AI subagents, custom MCP servers and Playwright that turn user stories into reviewed, executed and documented tests. Open to remote SDET and AI QA roles in US time zones.",
+      "subheadline": "11+ years in QA. I build human-in-the-loop AI testing workflows with AI subagents, custom MCP servers and Playwright that turn user stories into reviewed, executed and documented tests.",
       "terminal": [
         { "cmd": "$ npx playwright test", "out": "✓ 250+ UI tests + API tests across 95+ APIs · done in ≤ 33 min" },
         { "cmd": "$ diff pipeline --legacy=jenkins+selenium --new=gitlab-ci+playwright", "out": "↓ up to 67% faster daily runtime" },
@@ -71,7 +70,7 @@
       "title": "About",
       "paragraphs": [
         "I'm a Staff QA Engineer and SDET based in São Paulo, with 11+ years in quality assurance and test automation across regulated insurance, fintech, agtech and retail. At BNP Paribas Cardif I own the QA automation pipeline for a 9-person QA team, and I lead its modernization from a legacy Selenium/Jenkins setup to Playwright on GitLab CI/CD, cutting daily pipeline runtime by up to 67%.",
-        "Today my focus is AI in testing: human-supervised agentic workflows where AI subagents, custom MCP servers and an internal enterprise AI platform do the heavy lifting, and QA engineers keep the final say. I work in English, Spanish and Portuguese with business and technical stakeholders across Latin America and Europe, and I'm open to remote roles in US time zones."
+        "Today my focus is AI in testing: human-supervised agentic workflows where AI subagents, custom MCP servers and an internal enterprise AI platform do the heavy lifting, and QA engineers keep the final say. I work in English, Spanish and Portuguese with business and technical stakeholders across Latin America and Europe."
       ]
     },
     "ai_focus": {
@@ -118,12 +117,11 @@
         "tagline": "Owning the QA pipeline and bringing agentic AI into insurance testing.",
         "context": "Insurance products in a regulated, multicultural B2B2C environment, working with stakeholders across Latin America and Europe. I own the automation pipeline for a 9-person QA team and lead its modernization.",
         "highlights": [
-          "Cut daily pipeline runtime by up to 67% vs. the legacy Java-based Jenkins pipeline by replacing flaky Selenium tests with stable Playwright end-to-end tests. 250+ UI tests and API tests covering 95+ APIs now finish in 33 minutes or less.",
-          "Designed a human-in-the-loop agentic AI testing workflow: AI subagents go from user story to test strategy, BDD scenarios, Playwright code, execution and ALM Octane evidence, with final approval from two QA engineers.",
-          "Built a custom MCP server connecting AI agents to non-production environments, paired with Playwright MCP, plus a proof of concept that reduces a manual multi-tab token process to a single shell call taking seconds.",
-          "Lead the migration of the legacy test pipeline to GitLab CI/CD (risk mitigation, optimization, Git configuration) while moving the Selenium/Cucumber suite to Playwright (JavaScript).",
-          "Own the main branch and review and approve every merge request promoted from develop to main for a 9-person QA team.",
-          "Introduced automated progression testing on every new DEV deployment, followed by UAT validation with stakeholders. Lead AI enablement as the team's QA trainer and report automation and AI-adoption performance to management."
+          "Own the test automation pipeline and main branch for a 9-person QA team, approving 100% of merge requests to main; train the team on AI-assisted testing and report automation and AI-adoption metrics to management.",
+          "Cut daily pipeline runtime by up to 67% by migrating the legacy Java Selenium/Cucumber suite on Jenkins to Playwright (JavaScript) on GitLab CI/CD; 250+ UI tests and tests for 95+ APIs now run in 33 minutes or less.",
+          "Designed a human-in-the-loop agentic AI testing workflow: AI subagents turn a user story into a test strategy, BDD scenarios and Playwright code, run the tests and log evidence in ALM Octane, with sign-off by 2 QA engineers.",
+          "Built a custom MCP server that connects AI agents to non-production environments, and a proof of concept that replaced a manual, multi-tab token setup across proxies and backend services with one shell call that runs in seconds.",
+          "Partner with product owners and business analysts in architecture reviews to assess risk, estimate test effort and sharpen acceptance criteria; run automated progression tests on every DEV deployment before UAT sign-off."
         ],
         "stack": ["Playwright", "JavaScript", "Playwright MCP", "Custom MCP server", "AI subagents", "Enterprise LLM platform", "GitLab CI/CD", "Git", "Selenium", "Cucumber (BDD)", "ALM Octane", "REST APIs", "Jira", "Confluence"],
         "ai_angle": "This is where I build and run agentic AI testing in production QA work: MCP integrations, AI-generated BDD and test code, and a two-person human review gate on every change."
@@ -137,14 +135,13 @@
         "tagline": "Taking a global agtech platform from Test & Learn to production.",
         "context": "Led QA for the Valora Global Program, an agtech platform that engages farmers in Climate's planting and harvest planning, across web, mobile and backend.",
         "highlights": [
-          "Led QA validation for the Valora Global Program and drove its transition from a Test & Learn environment to a production-integrated platform.",
-          "Designed, built and maintained scalable automated web test suites with Cypress and Playwright, integrated into CI/CD pipelines with development and DevOps teams.",
-          "Managed merge requests and kept release cycles stable.",
-          "Delivered a consistent cross-platform experience through behavioral testing on Android and iOS physical devices and emulators.",
-          "Improved backend reliability by validating REST API endpoints with Postman and Swagger.",
-          "Authored test plans and technical documentation, and worked with stakeholders to clarify requirements, assess risks and close coverage gaps."
+          "Led QA for the Valora Global Program, an agtech platform for farmers' planting and harvest planning in Climate, through its move from a Test & Learn environment to production.",
+          "Led test optimization for the legacy-to-cloud migration, consolidating 56 manual tests into 23 automated Cypress tests.",
+          "Automated 18 Playwright test cases with stable date handling to remove flaky results, using feature flags and build hash checks to keep errors out of production.",
+          "Automated GitLab CI/CD pipeline controls using Datadog traffic monitoring and data warehouse (DWH) data.",
+          "Tested Android and iOS apps on physical devices and emulators, and validated REST APIs with Postman and Swagger/OpenAPI."
         ],
-        "stack": ["Cypress", "Playwright", "CI/CD", "Postman", "Swagger/OpenAPI", "REST APIs", "Android", "iOS", "Mobile testing", "Test planning"],
+        "stack": ["Cypress", "Playwright", "GitLab CI/CD", "Datadog", "Data warehouse (DWH)", "Postman", "Swagger/OpenAPI", "REST APIs", "Android", "iOS", "Mobile testing", "Test planning"],
         "ai_angle": "The Playwright and CI/CD engineering I did at Bayer is the foundation my AI-generated tests run on today. Agentic testing only pays off when the framework underneath is stable."
       },
       {
@@ -156,11 +153,10 @@
         "tagline": "Seven years of enterprise QA across telecom, retail and financial services.",
         "context": "Grew from intern to mid-level QA analyst across several client engagements, covering SAP, mobile and functional testing in Agile/Scrum teams.",
         "highlights": [
-          "Progressed from intern to mid-level QA analyst over 7 years across telecom, retail and financial services clients.",
+          "Promoted from intern to mid-level QA analyst over 7 years, serving telecom, retail and financial services clients.",
           "Automated SAP functional and regression suites with Tricentis Tosca.",
-          "Automated native, hybrid and web mobile tests with Appium on iOS and Android.",
-          "Covered a wide range of platforms by testing on physical devices and simulators.",
-          "Defined and executed functional and behavioral test strategies with supporting technical documentation, in Agile/Scrum ceremonies with cross-functional teams."
+          "Automated native, hybrid and mobile web tests with Appium on iOS and Android.",
+          "Defined and ran functional and behavioral test strategies with technical documentation in Agile/Scrum teams."
         ],
         "stack": ["Tricentis Tosca", "SAP", "Appium", "iOS", "Android", "Functional testing", "Regression testing", "Agile/Scrum"],
         "ai_angle": "Years of enterprise regression and cross-device testing taught me what good coverage looks like, and that's what I check for when I review AI-generated tests."
@@ -252,8 +248,8 @@
     },
     "contact": {
       "title": "Let's talk",
-      "text": "I'm looking for remote SDET, AI QA and Quality Engineering roles on teams in US time zones. If you're building AI-powered products, or want your team to use AI in testing safely, let's talk.",
-      "location": "São Paulo, Brazil · Remote (US time zones)",
+      "text": "Email and LinkedIn are the fastest ways to reach me.",
+      "location": "São Paulo, Brazil",
       "links": [
         { "label": "Email", "value": "denner.sp@hotmail.com", "href": "mailto:denner.sp@hotmail.com" },
         { "label": "LinkedIn", "value": "linkedin.com/in/denner-santana-778b67b7", "href": "https://www.linkedin.com/in/denner-santana-778b67b7" },
@@ -268,18 +264,18 @@
       "MCP", "Model Context Protocol", "Custom MCP server", "Playwright MCP", "LLM integration",
       "Enterprise AI platform", "AI-generated test cases", "AI-generated BDD", "Claude Code", "GitHub Copilot",
       "Playwright", "JavaScript", "Cypress", "Selenium", "Cucumber", "BDD", "Gherkin", "Appium", "Tricentis Tosca",
-      "GitLab CI/CD", "Jenkins", "Azure DevOps", "Git", "CI/CD pipeline optimization", "Flaky test reduction",
+      "GitLab CI/CD", "Jenkins", "Azure DevOps", "Datadog", "Data warehouse (DWH)", "Git", "CI/CD pipeline optimization", "Flaky test reduction",
       "Test framework migration", "API testing", "REST API", "Contract validation", "Postman", "Swagger", "OpenAPI",
       "JMeter", "Performance testing", "Mobile testing", "iOS", "Android", "ALM Octane", "Jira", "Confluence",
       "SQL", "Snowflake", "Python", "Shell scripting", "Shift-left testing", "Risk-based testing", "Exploratory testing",
       "UAT", "Agile", "Scrum", "QA leadership", "Merge request reviews", "QA training", "Insurance", "Fintech", "Agtech",
-      "Remote", "US time zones", "English", "Spanish", "Portuguese"
+      "English", "Spanish", "Portuguese"
     ]
   },
   "pt": {
     "meta": {
       "title": "Denner Santana | Staff QA Engineer / SDET, Automação de Testes com IA",
-      "description": "Staff QA Engineer / SDET com 11+ anos. Testes com IA agêntica, servidores MCP, Playwright e GitLab CI/CD. Aberto a vagas remotas (fusos dos EUA).",
+      "description": "Staff QA Engineer / SDET com mais de 11 anos em automação de testes. Playwright, GitLab CI/CD, testes de API e testes com IA usando servidores MCP.",
       "keywords": [
         "Engenheiro de QA com IA",
         "AI QA Engineer",
@@ -327,7 +323,7 @@
     "hero": {
       "eyebrow": "Staff QA Engineer / SDET · Automação de Testes com IA",
       "headline": "Testes agênticos. Aprovação humana.",
-      "subheadline": "11+ anos em QA. Crio fluxos de testes com IA e humano no circuito, usando subagentes de IA, servidores MCP customizados e Playwright, que transformam user stories em testes revisados, executados e documentados. Aberto a vagas remotas de SDET e AI QA em fusos horários dos EUA.",
+      "subheadline": "11+ anos em QA. Crio fluxos de testes com IA e humano no circuito, usando subagentes de IA, servidores MCP customizados e Playwright, que transformam user stories em testes revisados, executados e documentados.",
       "terminal": [
         { "cmd": "$ npx playwright test", "out": "✓ 250+ testes de UI + testes de API em 95+ APIs · concluído em ≤ 33 min" },
         { "cmd": "$ diff pipeline --legacy=jenkins+selenium --new=gitlab-ci+playwright", "out": "↓ até 67% mais rápido na execução diária" },
@@ -348,7 +344,7 @@
       "title": "Sobre",
       "paragraphs": [
         "Sou Staff QA Engineer e SDET em São Paulo, com 11+ anos em garantia de qualidade e automação de testes nos setores regulados de seguros, fintech, agtech e varejo. Na BNP Paribas Cardif, sou dono do pipeline de automação de QA de um time de 9 pessoas e lidero a modernização de um setup legado em Selenium/Jenkins para Playwright no GitLab CI/CD, reduzindo o tempo do pipeline diário em até 67%.",
-        "Hoje meu foco é IA aplicada a testes: fluxos agênticos supervisionados por humanos, em que subagentes de IA, servidores MCP customizados e uma plataforma corporativa de IA fazem o trabalho pesado, e os engenheiros de QA dão a palavra final. Trabalho em inglês, espanhol e português com stakeholders de negócio e técnicos na América Latina e na Europa, e estou aberto a vagas remotas em fusos horários dos EUA."
+        "Hoje meu foco é IA aplicada a testes: fluxos agênticos supervisionados por humanos, em que subagentes de IA, servidores MCP customizados e uma plataforma corporativa de IA fazem o trabalho pesado, e os engenheiros de QA dão a palavra final. Trabalho em inglês, espanhol e português com stakeholders de negócio e técnicos na América Latina e na Europa."
       ]
     },
     "ai_focus": {
@@ -395,12 +391,11 @@
         "tagline": "Dono do pipeline de QA e responsável por trazer IA agêntica aos testes de seguros.",
         "context": "Produtos de seguros em um ambiente regulado, multicultural e B2B2C, com stakeholders na América Latina e na Europa. Sou dono do pipeline de automação de um time de QA de 9 pessoas e lidero sua modernização.",
         "highlights": [
-          "Reduzi o tempo do pipeline diário em até 67% em relação ao pipeline legado em Jenkins (Java) ao substituir testes Selenium instáveis por testes end-to-end estáveis em Playwright. 250+ testes de UI e testes de API em 95+ APIs agora terminam em 33 minutos ou menos.",
-          "Desenhei um fluxo de testes com IA agêntica e humano no circuito: subagentes de IA vão da user story à estratégia de testes, cenários BDD, código Playwright, execução e evidências no ALM Octane, com aprovação final de dois engenheiros de QA.",
-          "Construí um servidor MCP customizado que conecta agentes de IA a ambientes não produtivos, combinado com o Playwright MCP, além de uma prova de conceito que reduz um processo manual de tokens com várias abas a uma única chamada de shell que leva segundos.",
-          "Lidero a migração do pipeline de testes legado para o GitLab CI/CD (mitigação de riscos, otimização, configuração do Git) enquanto migro a suíte Selenium/Cucumber para Playwright (JavaScript).",
-          "Sou responsável pela branch main e reviso e aprovo cada merge request promovido de develop para main em um time de QA de 9 pessoas.",
-          "Implantei testes de progressão automatizados a cada novo deploy em DEV, seguidos de validação em UAT com stakeholders. Lidero a capacitação em IA como instrutor de QA do time e reporto à gestão o desempenho da automação e da adoção de IA."
+          "Responsável pela pipeline de automação e pela branch main de um time de QA de 9 pessoas, aprovando 100% dos merge requests para main; capacito o time em testes com IA e reporto à gestão os indicadores de automação e adoção de IA.",
+          "Reduzi em até 67% o tempo diário da pipeline ao migrar a suíte legada em Java (Selenium/Cucumber no Jenkins) para Playwright (JavaScript) no GitLab CI/CD; mais de 250 testes de UI e testes de mais de 95 APIs rodam hoje em até 33 minutos.",
+          "Desenhei um fluxo de testes com IA agêntica e supervisão humana: subagentes transformam a user story em estratégia de teste, cenários BDD e código Playwright, executam os testes e registram as evidências no ALM Octane, com aprovação final de 2 QAs.",
+          "Criei um servidor MCP que conecta agentes de IA aos ambientes não produtivos e uma prova de conceito que trocou a configuração manual de tokens em várias abas, entre proxies e serviços de backend, por um único comando shell que roda em segundos.",
+          "Atuo com POs e analistas de negócio em revisões de arquitetura para avaliar riscos, estimar o esforço de teste e refinar critérios de aceite; executo testes progressivos automatizados a cada deploy em DEV antes do aceite em UAT."
         ],
         "stack": ["Playwright", "JavaScript", "Playwright MCP", "Servidor MCP customizado", "Subagentes de IA", "Plataforma corporativa de LLM", "GitLab CI/CD", "Git", "Selenium", "Cucumber (BDD)", "ALM Octane", "APIs REST", "Jira", "Confluence"],
         "ai_angle": "É aqui que construo e opero testes com IA agêntica no trabalho real de QA: integrações MCP, BDD e código de teste gerados por IA, e uma revisão humana feita por duas pessoas em cada mudança."
@@ -414,14 +409,13 @@
         "tagline": "Levando uma plataforma global de agtech do Test & Learn à produção.",
         "context": "Liderei o QA do Valora Global Program, uma plataforma de agtech que engaja agricultores no planejamento de plantio e colheita da Climate, em web, mobile e backend.",
         "highlights": [
-          "Liderei a validação de QA do Valora Global Program e conduzi sua transição de um ambiente Test & Learn para uma plataforma integrada à produção.",
-          "Projetei, implementei e mantive suítes escaláveis de testes web automatizados com Cypress e Playwright, integradas a pipelines de CI/CD em conjunto com os times de desenvolvimento e DevOps.",
-          "Gerenciei merge requests e mantive ciclos de release estáveis.",
-          "Garanti uma experiência consistente entre plataformas com testes comportamentais em dispositivos físicos e emuladores Android e iOS.",
-          "Aumentei a confiabilidade do backend validando endpoints de API REST com Postman e Swagger.",
-          "Escrevi planos de teste e documentação técnica, e trabalhei com stakeholders para esclarecer requisitos, avaliar riscos e fechar lacunas de cobertura."
+          "Liderei o QA do Valora Global Program, plataforma agtech de planejamento de plantio e colheita para agricultores no Climate, na transição do ambiente Test & Learn para produção.",
+          "Liderei a otimização dos testes na migração do sistema legado para cloud, consolidando 56 testes manuais em 23 testes automatizados com Cypress.",
+          "Automatizei 18 casos de teste com Playwright, com tratamento de datas para eliminar testes instáveis (flaky) e uso de feature flags e hash de build para impedir erros em produção.",
+          "Automatizei controles da pipeline no GitLab CI/CD com monitoramento de tráfego no Datadog e dados do data warehouse (DWH).",
+          "Testei apps Android e iOS em dispositivos físicos e emuladores e validei APIs REST com Postman e Swagger/OpenAPI."
         ],
-        "stack": ["Cypress", "Playwright", "CI/CD", "Postman", "Swagger/OpenAPI", "APIs REST", "Android", "iOS", "Testes mobile", "Planejamento de testes"],
+        "stack": ["Cypress", "Playwright", "GitLab CI/CD", "Datadog", "Data warehouse (DWH)", "Postman", "Swagger/OpenAPI", "APIs REST", "Android", "iOS", "Testes mobile", "Planejamento de testes"],
         "ai_angle": "A engenharia de Playwright e CI/CD que fiz na Bayer é a base sobre a qual meus testes gerados por IA rodam hoje. Testes agênticos só valem a pena quando o framework por baixo é estável."
       },
       {
@@ -433,11 +427,10 @@
         "tagline": "Sete anos de QA corporativo em telecom, varejo e serviços financeiros.",
         "context": "Cresci de estagiário a analista de QA pleno em diversos projetos de clientes, com testes de SAP, mobile e funcionais em times Agile/Scrum.",
         "highlights": [
-          "Evoluí de estagiário a analista de QA pleno ao longo de 7 anos, em clientes de telecom, varejo e serviços financeiros.",
+          "Promovido de estagiário a analista de QA pleno em 7 anos, atendendo clientes de telecom, varejo e serviços financeiros.",
           "Automatizei suítes funcionais e de regressão de SAP com Tricentis Tosca.",
           "Automatizei testes mobile nativos, híbridos e web com Appium em iOS e Android.",
-          "Cobri uma grande variedade de plataformas testando em dispositivos físicos e simuladores.",
-          "Defini e executei estratégias de testes funcionais e comportamentais com documentação técnica, em cerimônias Agile/Scrum com times multifuncionais."
+          "Defini e executei estratégias de testes funcionais e comportamentais com documentação técnica em times Agile/Scrum."
         ],
         "stack": ["Tricentis Tosca", "SAP", "Appium", "iOS", "Android", "Testes funcionais", "Testes de regressão", "Agile/Scrum"],
         "ai_angle": "Anos de testes corporativos de regressão e em múltiplos dispositivos me ensinaram o que é uma boa cobertura, e é isso que eu verifico quando reviso testes gerados por IA."
@@ -529,8 +522,8 @@
     },
     "contact": {
       "title": "Vamos conversar",
-      "text": "Procuro vagas remotas de SDET, AI QA e Quality Engineering em times nos fusos horários dos EUA. Se você está construindo produtos com IA, ou quer que seu time use IA nos testes com segurança, vamos conversar.",
-      "location": "São Paulo, Brasil · Remoto (fusos dos EUA)",
+      "text": "E-mail e LinkedIn são as formas mais rápidas de falar comigo.",
+      "location": "São Paulo, Brasil",
       "links": [
         { "label": "E-mail", "value": "denner.sp@hotmail.com", "href": "mailto:denner.sp@hotmail.com" },
         { "label": "LinkedIn", "value": "linkedin.com/in/denner-santana-778b67b7", "href": "https://www.linkedin.com/in/denner-santana-778b67b7" },
@@ -545,12 +538,12 @@
       "MCP", "Model Context Protocol", "Servidor MCP customizado", "Playwright MCP", "Integração com LLM",
       "Plataforma corporativa de IA", "Casos de teste gerados por IA", "BDD gerado por IA", "Claude Code", "GitHub Copilot",
       "Playwright", "JavaScript", "Cypress", "Selenium", "Cucumber", "BDD", "Gherkin", "Appium", "Tricentis Tosca",
-      "GitLab CI/CD", "Jenkins", "Azure DevOps", "Git", "Otimização de pipeline CI/CD", "Redução de testes flaky",
+      "GitLab CI/CD", "Jenkins", "Azure DevOps", "Datadog", "Data warehouse (DWH)", "Git", "Otimização de pipeline CI/CD", "Redução de testes flaky",
       "Migração de framework de testes", "Testes de API", "API REST", "Validação de contrato", "Postman", "Swagger", "OpenAPI",
       "JMeter", "Testes de performance", "Testes mobile", "iOS", "Android", "ALM Octane", "Jira", "Confluence",
       "SQL", "Snowflake", "Python", "Shell script", "Shift-left testing", "Testes baseados em risco", "Testes exploratórios",
       "UAT", "Agile", "Scrum", "Liderança de QA", "Revisão de merge requests", "Treinamento de QA", "Seguros", "Fintech", "Agtech",
-      "Remoto", "Fusos horários dos EUA", "Inglês", "Espanhol", "Português"
+      "Inglês", "Espanhol", "Português"
     ]
   }
 }
