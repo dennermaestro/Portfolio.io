@@ -175,7 +175,6 @@ parts.append(f'''<section class="hero" id="top" aria-labelledby="hero-name">
         <p class="hero-lead">{T(h_en["subheadline"], h_pt["subheadline"])}</p>
       </div>
       <div class="hero-side">
-        <p class="avail"><span class="pip" aria-hidden="true"></span>{T("Open to remote roles in US time zones", "Aberto a vagas remotas em fusos dos EUA")}</p>
         <div class="ctas">
           <a class="btn btn--blue" href="#work">{T("See my work", "Ver meu trabalho")}</a>
           <a class="btn" href="#contact">{T(h_en["cta_secondary"]["label"], h_pt["cta_secondary"]["label"])}</a>
